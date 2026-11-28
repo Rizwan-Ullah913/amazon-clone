@@ -3,186 +3,204 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amazon.in</title>
+    <title>Amazon.in - Online Shopping</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-      <header>
+<body id="top">
+    <header>
         <div class="navbar">
             <div class="nav-logo">
-                <div class="logo"></div>
-                <div class="location">
-                    <p>Deliver to </p>
-                    <p><i class="fas fa-map-marker-alt"></i> <b>India</b> </p>
-                   
-                    
-                </div>
-                <div class="nav-search">
-                    <select name="" id="" class="search-select">
-                        <option value="">All</option>
-                    </select>
-                    <input type="text" placeholder="Search Amazon" class="search-input">
-                    <div class="search-icon"><i class="fas fa-search"></i>
-                    </div>
-                </div>
-                <div class="flag">
-                    <p><i class="fas fa-flag-usa"></i>
-                    <select name="" id="" class="flag-select">
-                        <option value="">Eng</option>
-                        <option value="">Hindi</option>
-                        <option value="">Urdu</option>
-                    </select></p>
-                </div>
-                <div class="nav-signin">
-                    <p><span>Hello,  signin</span></p>
-                    <b>Acounts & Lists</b>
-                </div>
-                <div class="nav-return">
-                    <p><span>Returns</span></p>
-                    <b>& Orders</b>
-                </div>
-                <div class="nav-cart">
-                    <i class="fas fa-shopping-cart"></i><b>Cart</b>
+                <a href="#top" class="logo-link border" aria-label="Amazon Home">
+                    <div class="logo"></div>
+                </a>
 
+                <div class="location border">
+                    <p class="deliver-to">Deliver to</p>
+                    <p class="deliver-country"><i class="fas fa-map-marker-alt"></i> <b>India</b></p>
+                </div>
+
+                <div class="nav-search">
+                    <select aria-label="Search category" class="search-select">
+                        <option value="all">All</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="fashion">Fashion</option>
+                        <option value="beauty">Beauty</option>
+                        <option value="home">Home</option>
+                        <option value="toys">Toys</option>
+                    </select>
+                    <input type="text" placeholder="Search Amazon" aria-label="Search Amazon" class="search-input">
+                    <button type="button" class="search-icon" aria-label="Search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+
+                <div class="flag border">
+                    <i class="fas fa-globe"></i>
+                    <select aria-label="Select language" class="flag-select">
+                        <option value="en">EN</option>
+                        <option value="hi">HI</option>
+                        <option value="ur">UR</option>
+                    </select>
+                </div>
+
+                <div class="nav-signin border">
+                    <p><span>Hello, sign in</span></p>
+                    <b>Accounts &amp; Lists</b>
+                </div>
+
+                <div class="nav-return border">
+                    <p><span>Returns</span></p>
+                    <b>&amp; Orders</b>
+                </div>
+
+                <div class="nav-cart border">
+                    <i class="fas fa-shopping-cart"></i>
+                    <b>Cart</b>
                 </div>
             </div>
         </div>
-        <div class="panel">
-            <div class="panel-all">
-                <a href=""><i class="fas fa-bars"></i></a>
-                <a href="" class="all">All</a>
 
+        <nav class="panel" aria-label="Primary categories">
+            <div class="panel-all border">
+                <a href="#"><i class="fas fa-bars"></i> <span class="all">All</span></a>
             </div>
             <div class="panel-option">
-                <a href="">Today's Deals</a>
-                <a href="">Customer Service</a>  
-                <a href="">Registry</a>
-                <a href="">Gift Cards</a>
-                <a href="">Sell</a>
-               
+                <a href="#" class="border">Today's Deals</a>
+                <a href="#" class="border">Customer Service</a>
+                <a href="#" class="border">Registry</a>
+                <a href="#" class="border">Gift Cards</a>
+                <a href="#" class="border">Sell</a>
             </div>
-            <div class="panel-deals"><a href=""><b>Shop deals in Electronics</b></a></div>
-        </div>
-      </header>
-   
-   
-            <main>
-                <div class="a21">
-                    <div class="a22">You are on amazon com, You can also shop on Amazon india for millions of products with fast local delivery.   
-                        <a href="">Click here to go to amazon.in</a> </div>
-                </div>
+            <div class="panel-deals border">
+                <a href="#"><b>Shop deals in Electronics</b></a>
+            </div>
+        </nav>
+    </header>
 
-                <div class="a23">
-                    <div class="box1 box"><h2 id="c1">Personal Care</h2>
-                        <div class="b1"></div>
-                        <p id="c2"><a href="">See More</a></p>
-                    </div>
-                    <div class="box2 box"><h2 id="d1">Electronics</h2>
-                        <div class="b11"></div>
-                        <p id="d2"><a href="">See More</a></p>
+    <main>
+        <section class="a21" aria-label="Featured promotion">
+            <div class="a22">
+                <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery.
+                    <a href="https://www.amazon.in" target="_blank" rel="noopener noreferrer">Click here to go to amazon.in</a>
+                </p>
+            </div>
+        </section>
 
-                    </div>
-                    <div class="box3 box"><h2 id="e1">Cleaning</h2>
-                        <div class="b12"></div>
-                        <p id="e2"><a href="">See More</a></p>
+        <section class="a23" aria-label="Product categories">
+            <div class="box">
+                <h2>Beauty &amp; Makeup</h2>
+                <div class="box-img img-beauty"></div>
+                <p class="box-link"><a href="#">See more</a></p>
+            </div>
 
-                    </div>
-                    <div class="box4 box"><h2 id="f1">Nature</h2>
-                        <div class="b13"></div>
-                        <p id="f2"><a href="">See More</a></p>
-                        
-                    </div>
-                    <div class="box5 box"><h2 id="g1">Nature</h2>
-                        <div class="b14"></div>
-                        <p id="g2"><a href="">See More</a></p>
-                        
-                    </div>
-                    <div class="box6 box"><h2 id="h1">Kids</h2>
-                        <div class="b15"></div>
-                        <p id="h2"><a href="">See More</a></p>
-                        
-                    </div>
-                    <div class="box7 box"><h2 id="i1">Garments</h2>
-                        <div class="b16"></div>
-                        <p id="i2"><a href="">See More</a></p>
-                        
-                    </div>
-                    <div class="box8 box"><h2 id="f1">Makeup</h2>
-                        <div class="b1"></div>
-                        <p id="f2"><a href="">See More</a></p>
-                        
-                    </div>
-                
-                </div>
-                
-            </main>
+            <div class="box">
+                <h2>Electronics &amp; Storage</h2>
+                <div class="box-img img-electronics"></div>
+                <p class="box-link"><a href="#">See more</a></p>
+            </div>
+
+            <div class="box">
+                <h2>Personal Care</h2>
+                <div class="box-img img-personal-care"></div>
+                <p class="box-link"><a href="#">See more</a></p>
+            </div>
+
+            <div class="box">
+                <h2>Home Decor</h2>
+                <div class="box-img img-home"></div>
+                <p class="box-link"><a href="#">See more</a></p>
+            </div>
+
+            <div class="box">
+                <h2>Kids &amp; Toys</h2>
+                <div class="box-img img-kids"></div>
+                <p class="box-link"><a href="#">See more</a></p>
+            </div>
+
+            <div class="box">
+                <h2>Fashion &amp; Garments</h2>
+                <div class="box-img img-fashion"></div>
+                <p class="box-link"><a href="#">See more</a></p>
+            </div>
+
+            <div class="box">
+                <h2>Skincare Essentials</h2>
+                <div class="box-img img-personal-care"></div>
+                <p class="box-link"><a href="#">See more</a></p>
+            </div>
+
+            <div class="box">
+                <h2>Trending Styles</h2>
+                <div class="box-img img-fashion"></div>
+                <p class="box-link"><a href="#">See more</a></p>
+            </div>
+        </section>
+    </main>
 
     <footer>
-                <div class="a24">Back to top</div>
+        <a href="#top" class="a24">Back to top</a>
 
-                <div class="a25">
-                   
-                    <ul>
-                        <p>Get to know us</p>
-                        <a href="">Blog</a>
-                        <a href="">Careers</a>
-                        <a href="">About Amazon</a>
-                        <a href="">Amazon Devices</a>
-                        <a href="">Amazon Science</a>
-                        <a href="">Investor Relation</a>
-                    
-                    </ul>
-                    
-                    <ul>
-                        <p>Make Money With Us</p>
-                        <a href="">Blog</a>
-                        <a href="">Careers</a>
-                        <a href="">About Amazon</a>
-                        <a href="">Amazon Devices</a>
-                        <a href="">Amazon Science</a>
-                        <a href="">Investor Relation</a>
-                    
-                    </ul>
-                    <ul>
-                        <p>Amazon Payment Product</p>
-                        <a href="">Blog</a>
-                        <a href="">Careers</a>
-                        <a href="">About Amazon</a>
-                        <a href="">Amazon Devices</a>
-                        <a href="">Amazon Science</a>
-                        <a href="">Investor Relation</a>
-                    
-                    </ul>
-                    <ul>
-                        <p>Let Us Help You</p>
-                        <a href="">Blog</a>
-                        <a href="">Careers</a>
-                        <a href="">About Amazon</a>
-                        <a href="">Amazon Devices</a>
-                        <a href="">Amazon Science</a>
-                        <a href="">Investor Relation</a>
-                    
-                    </ul>
-                </div>
-             
-                <div class="a26">
-                    <div class="z1"></div>
-                </div>
+        <div class="a25">
+            <div class="footer-col">
+                <p>Get to Know Us</p>
+                <ul>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About Amazon</a></li>
+                    <li><a href="#">Investor Relations</a></li>
+                    <li><a href="#">Amazon Devices</a></li>
+                    <li><a href="#">Amazon Science</a></li>
+                </ul>
+            </div>
 
-                <div class="a27">
-                    <div class="y2">
-                        <a href="">Condition of Use</a>
-                        <a href="">Privacy Notice</a>
-                        <a href="">Your Ads Privacy Choices</a>
-                        
-                    </div>
-                    <div class="x3">1996-2023, Amazon.com, Inc. or its affiliates</div>
-                </div>
+            <div class="footer-col">
+                <p>Make Money with Us</p>
+                <ul>
+                    <li><a href="#">Sell products on Amazon</a></li>
+                    <li><a href="#">Sell on Amazon Business</a></li>
+                    <li><a href="#">Sell apps on Amazon</a></li>
+                    <li><a href="#">Become an Affiliate</a></li>
+                    <li><a href="#">Advertise Your Products</a></li>
+                    <li><a href="#">Self-Publish with Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <p>Amazon Payment Products</p>
+                <ul>
+                    <li><a href="#">Amazon Business Card</a></li>
+                    <li><a href="#">Shop with Points</a></li>
+                    <li><a href="#">Reload Your Balance</a></li>
+                    <li><a href="#">Amazon Currency Converter</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <p>Let Us Help You</p>
+                <ul>
+                    <li><a href="#">Amazon and COVID-19</a></li>
+                    <li><a href="#">Your Account</a></li>
+                    <li><a href="#">Your Orders</a></li>
+                    <li><a href="#">Shipping Rates &amp; Policies</a></li>
+                    <li><a href="#">Returns &amp; Replacements</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="a26">
+            <div class="z1"></div>
+        </div>
+
+        <div class="a27">
+            <div class="y2">
+                <a href="#">Conditions of Use</a>
+                <a href="#">Privacy Notice</a>
+                <a href="#">Your Ads Privacy Choices</a>
+            </div>
+            <div class="x3">&copy; 1996-2026, Amazon.com, Inc. or its affiliates</div>
+        </div>
     </footer>
-
-  
-
 </body>
 </html>
